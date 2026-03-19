@@ -1,3 +1,3 @@
-# Monday Trade Referral Landing
+# Monday Trade Referral Landing (V2)
 
-SEO optimized landing page.
+Bright UI + SEO optimized landing page
