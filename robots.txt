@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://monday-trade-referral-code.vercel.app/sitemap.xml
